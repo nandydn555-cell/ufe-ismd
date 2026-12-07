@@ -39,7 +39,7 @@ export default function Portfolio() {
     <div>
       <PageHeader
         title={t('Портфолио', 'Portfolio')}
-        description={t('Даалгавар, төсөл, гэрчилгээ, амжилтаа нэг дор. Бичил төсөл, семинар, АБСД дуусгахад гэрчилгээтэйгээр автоматаар нэмэгдэнэ.', 'Assignments, projects, certificates and achievements in one place. Finished projects, seminars and АБСД are added automatically with their certificates.')}
+        description={t('Даалгавар, төсөл, гэрчилгээ, амжилтаа энд хадгална. Бичил төсөл, семинар, АБСД дуусгахад гэрчилгээтэйгээр автоматаар нэмэгдэнэ.', 'Your assignments, projects, certificates and achievements. Finished projects, seminars and АБСД are added automatically with their certificates.')}
         actions={
           <>
             <ButtonLink to="/app/portfolio/cv" variant="secondary"><FileText aria-hidden /> {t('CV үүсгэх', 'Build CV')}</ButtonLink>

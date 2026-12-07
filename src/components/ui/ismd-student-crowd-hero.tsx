@@ -584,11 +584,11 @@ export function IsmdStudentCrowdHero({ people, signals, memberCount, newThisWeek
       <main className="hero">
         <span className="kick"><i />UFE · Information Systems Department</span>
         <h1>
-          <span className="w">{t('Нэг', 'One')}</span> <span className="w">{t('тэнхим.', 'department.')}</span>{' '}
-          <span className="ph p1"><span className="w">{t('Нэг', 'One')}</span> <span className="w">{t('нийгэмлэг.', 'community.')}</span></span>{' '}
-          <span className="ph p2"><em><span className="w">{t('Хязгааргүй', 'Endless')}</span> <span className="w">{t('боломж.', 'possibilities.')}</span></em></span>
+          <span className="w">{t('Хугацаагаа', 'Know')}</span> <span className="w">{t('мэд,', 'your deadlines,')}</span>{' '}
+          <span className="ph p1"><span className="w">{t('тохирохоо', 'find')}</span> <span className="w">{t('ол,', 'what fits,')}</span></span>{' '}
+          <span className="ph p2"><em><span className="w">{t('хамт олонтойгоо', 'meet')}</span> <span className="w">{t('танилц.', 'your people.')}</span></em></span>
         </h1>
-        <p className="lead">{t('Мэдээлэл, мэдлэг, боломж, хамтын ажиллагааг нэг дор нэгтгэсэн ISMD-ийн оюутны дижитал орчин.', "ISMD's digital home for students — news, knowledge, opportunities and collaboration in one place.")}</p>
+        <p className="lead">{t('Мэдээллийн системийн тэнхимийн оюутнуудад зориулсан сайт: зарлал, хугацаа, боломж, төсөл, асуулт асуух газар.', 'A site for students of the Information Systems Department: notices and deadlines, opportunities, projects, and a place to ask questions.')}</p>
         <div className="ctas">
           <Link className="btn pri" to={signedIn ? '/app/settings/character' : '/join'}>{t('Өөрийн дүрээ бүтээх', 'Create your character')}</Link>
           <Link className="btn" to="/community">{t('Community-тэй танилцах', 'Meet the community')}</Link>

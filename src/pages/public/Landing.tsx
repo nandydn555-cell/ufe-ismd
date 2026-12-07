@@ -73,7 +73,7 @@ export default function Landing() {
       <section className="mx-auto grid max-w-[1240px] gap-10 px-5 py-16 md:py-24 lg:grid-cols-[1.1fr_1fr]">
         <div>
           <h2 className="font-display text-[32px] leading-tight tracking-[-0.015em] text-ink md:text-[40px]">{t('Энэ долоо хоногт', 'This week')}</h2>
-          <p className="mt-2 max-w-md text-[15px] leading-6 text-muted">{t('Хугацаа нь ойртож буй мэдээ, боломж, семинарууд — Deadline Radar-аас.', 'Upcoming deadlines, opportunities and seminars — straight from Deadline Radar.')}</p>
+          <p className="mt-2 max-w-md text-[15px] leading-6 text-muted">{t('Хугацаа нь ойртож буй мэдээ, боломж, семинарууд. Deadline Radar-аас авсан.', 'Upcoming deadlines, opportunities and seminars, taken from Deadline Radar.')}</p>
           <ol className="mt-8 border-l-2 border-sky-2">
             {upcoming.length === 0 ? <li className="pl-6 text-sm text-muted">{t('Ойрын хугацаанд товлосон зүйл алга.', 'Nothing scheduled soon.')}</li> : null}
             {upcoming.map((u) => (
@@ -96,7 +96,7 @@ export default function Landing() {
 
         <div>
           <h2 className="font-display text-[32px] leading-tight tracking-[-0.015em] text-ink md:text-[40px]">{t('Community-д яг одоо', 'In the community now')}</h2>
-          <p className="mt-2 max-w-md text-[15px] leading-6 text-muted">{t('Асуулт, кодын тусламж, баг хайх, төслийн үзэсгэлэн — оюутнууд өөрсдөө.', 'Questions, code help, team finder and showcases — by students.')}</p>
+          <p className="mt-2 max-w-md text-[15px] leading-6 text-muted">{t('Асуулт, кодын тусламж, баг хайх, төслийн үзэсгэлэн. Бүгдийг оюутнууд өөрсдөө бичдэг.', 'Questions, code help, team finder and project showcases, all written by students.')}</p>
           <ul className="mt-8 divide-y divide-line overflow-hidden rounded-panel border border-line bg-white">
             {hot.map((p) => {
               const a = profiles.get(p.author_id)
@@ -125,17 +125,17 @@ export default function Landing() {
       <section className="border-y border-line bg-white">
         <div className="mx-auto grid max-w-[1240px] gap-10 px-5 py-16 md:grid-cols-[320px_1fr] md:py-20">
           <div>
-            <h2 className="font-display text-[30px] leading-tight tracking-[-0.015em] text-ink md:text-[36px]">{t('Нэг дор бүгд', 'Everything in one place')}</h2>
+            <h2 className="font-display text-[30px] leading-tight tracking-[-0.015em] text-ink md:text-[36px]">{t('Юу байдаг вэ', 'What is on the hub')}</h2>
             <p className="mt-3 text-[15px] leading-6 text-muted">{t('Тэнхимийн мэдээллээс эхлээд дадлага, ментор, сэтгэл зүйн дэмжлэг хүртэл.', 'From department news to internships, mentors and wellbeing support.')}</p>
           </div>
           <dl className="grid gap-x-10 gap-y-7 sm:grid-cols-2">
             {[
-              [t('Мэдээ ба Deadline Radar', 'News & Deadline Radar'), t('Танд хамаатай зарлал, “Ойлголоо” баталгаа, сануулга, календарь.', 'Targeted notices, acknowledgements, reminders and a calendar.'), '/news'],
-              [t('Боломжийн төв', 'Opportunity Hub'), t('Тэтгэлэг, солилцоо, хакатон — таны профайлд хэр тохирохыг тайлбартай нь.', 'Scholarships, exchanges, hackathons — with an explained match score.'), '/opportunities'],
-              [t('АБСД ба бичил төсөл', 'Work-based learning & micro-projects'), t('Өргөдлөөс гэрчилгээ, портфолио хүртэлх бүх шат.', 'Every step from application to certificate and portfolio.'), userId ? '/app/absd' : '/join'],
+              [t('Мэдээ ба Deadline Radar', 'News & Deadline Radar'), t('Танд хамаатай зарлал, “Ойлголоо” баталгаа, сануулга, календарь.', 'Notices aimed at you, read confirmations, reminders and a calendar.'), '/news'],
+              [t('Боломжийн төв', 'Opportunity Hub'), t('Тэтгэлэг, солилцоо, хакатон. Таны профайлд хэр тохирохыг тайлбарлана.', 'Scholarships, exchanges and hackathons, with a match score that explains itself.'), '/opportunities'],
+              [t('АБСД ба бичил төсөл', 'Work-based learning & micro-projects'), t('Өргөдлөөс гэрчилгээ, портфолио хүртэл.', 'From application to certificate and portfolio.'), userId ? '/app/absd' : '/join'],
               ['Community', t('Асуулт, код, баг хайх, White Hats клуб.', 'Questions, code, team finder and the White Hats club.'), '/community'],
               [t('Ментор ба карьер', 'Mentors & career'), t('Төгсөгчидтэй 15 минутын кофе чат, карьерын замнал.', '15-minute coffee chats with alumni, career paths.'), userId ? '/app/mentoring' : '/join'],
-              [t('Санал хүсэлт ба дэмжлэг', 'Support & feedback'), t('Нэргүй асуулт, зөвлөгөө, “Та хэлсэн — Бид хийсэн”.', 'Anonymous questions, counselling, “You said — we did”.'), userId ? '/app/tickets' : '/join'],
+              [t('Санал хүсэлт ба дэмжлэг', 'Support & feedback'), t('Нэргүй асуулт, зөвлөгөө, “Та хэлсэн, бид хийсэн”.', 'Anonymous questions, counselling, and “You said, we did”.'), userId ? '/app/tickets' : '/join'],
             ].map(([title, body, to]) => (
               <div key={title}>
                 <dt>
@@ -155,11 +155,11 @@ export default function Landing() {
         <div className="relative overflow-hidden rounded-panel bg-[#e6f4ec] p-8 md:p-10">
           <Sprout className="absolute -right-6 -top-6 size-40 text-leaf/10" aria-hidden />
           <p className="text-[13px] font-semibold text-leaf">{t('Ногоон найз', 'Green Friend')}</p>
-          <h2 className="mt-2 font-display text-[30px] leading-tight text-ink">{t('Тэнхимийн ургамал бүр эзэнтэй.', 'Every plant in the department has a friend.')}</h2>
+          <h2 className="mt-2 font-display text-[30px] leading-tight text-ink">{t('Тэнхимийн нэг ургамлыг арчил.', 'Look after a department plant.')}</h2>
           <p className="mt-3 max-w-md text-[15px] leading-6 text-ink-2">
             {t(
-              `Одоогоор ${owned} ургамал эзэнтэй, ${available} нь шинэ найзаа хүлээж байна. QR уншуулж check-in хийж, оноо цуглуул.`,
-              `${owned} plants have owners and ${available} are waiting for a friend. Scan the QR to check in and earn points.`,
+              `Одоогоор ${owned} ургамал эзэнтэй, ${available} нь эзэнгүй байна. QR уншуулж check-in хийж, оноо цуглуул.`,
+              `${owned} plants have owners and ${available} do not yet. Scan the QR to check in and earn points.`,
             )}
           </p>
           <ButtonLink to={userId ? '/app/green' : '/join'} variant="leaf" className="mt-6">

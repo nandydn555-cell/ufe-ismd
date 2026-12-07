@@ -39,7 +39,7 @@ export default function Radar() {
     <div>
       <PageHeader
         title="Deadline Radar"
-        description={t('Танд хамаатай бүх хугацаа нэг дор — мэдээ, хадгалсан боломж, ярилцлага, семинар, төслийн шат.', 'Every deadline that concerns you — notices, saved opportunities, interviews, seminars and milestones.')}
+        description={t('Танд хамаатай хугацаанууд: мэдээ, хадгалсан боломж, ярилцлага, семинар, төслийн шат.', 'Deadlines that concern you: notices, saved opportunities, interviews, seminars and project milestones.')}
         actions={
           <>
             <Segmented label={t('Харагдац', 'View')} value={view} onChange={setView} options={[{ value: 'list', label: <span className="inline-flex items-center gap-1.5"><List className="size-4" />{t('Жагсаалт', 'List')}</span> }, { value: 'month', label: <span className="inline-flex items-center gap-1.5"><CalendarDays className="size-4" />{t('Сар', 'Month')}</span> }]} />
