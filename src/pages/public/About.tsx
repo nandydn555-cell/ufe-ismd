@@ -13,10 +13,10 @@ export default function About() {
   const faculty = useTable('faculty')
   const clubs = useTable('clubs')
   const pillars = [
-    { icon: Radar, mn: 'Мэдээлэл алдахгүй', en: 'Never miss a notice', dmn: 'Зарлал, хугацаа, сануулга нэг дор. Заавал унших мэдээг баталгаажуулна.', den: 'Notices, deadlines and reminders in one place, with read-confirmation for mandatory ones.' },
-    { icon: Sparkles, mn: 'Боломжийг олох', en: 'Find opportunities', dmn: 'Тэтгэлэг, солилцоо, тэмцээн, дадлага — танд яагаад тохирохыг тайлбарлана.', den: 'Scholarships, exchanges, competitions and internships — with the reason each one fits you.' },
-    { icon: Briefcase, mn: 'Бодит туршлага', en: 'Real experience', dmn: 'АБСД, бичил төсөл, гэрчилгээ, портфолио — бүгд нэг урсгалаар.', den: 'Work-based learning, micro-projects, certificates and portfolio in one flow.' },
-    { icon: MessagesSquare, mn: 'Хамтдаа суралцах', en: 'Learn together', dmn: 'Асуулт, кодын тусламж, баг хайх, клуб, семинар, ментор.', den: 'Questions, code help, team finder, clubs, seminars and mentors.' },
+    { icon: Radar, mn: 'Зарлал ба хугацаа', en: 'Notices and deadlines', dmn: 'Зарлал, хугацаа, сануулга. Заавал унших мэдээг уншсан гэж баталгаажуулна.', den: 'Notices, deadlines and reminders. Mandatory notices ask you to confirm you have read them.' },
+    { icon: Sparkles, mn: 'Боломж', en: 'Opportunities', dmn: 'Тэтгэлэг, солилцоо, тэмцээн, дадлага. Тус бүр танд яагаад тохирохыг тайлбарлана.', den: 'Scholarships, exchanges, competitions and internships, each with the reason it fits you.' },
+    { icon: Briefcase, mn: 'Ажлын туршлага', en: 'Work experience', dmn: 'АБСД, бичил төсөл, гэрчилгээ, портфолио.', den: 'Work-based learning, micro-projects, certificates and a portfolio.' },
+    { icon: MessagesSquare, mn: 'Community', en: 'Community', dmn: 'Асуулт, кодын тусламж, баг хайх, клуб, семинар, ментор.', den: 'Questions, code help, team finder, clubs, seminars and mentors.' },
     { icon: Sprout, mn: 'Ногоон найз', en: 'Green Friend', dmn: 'Оюутан бүр тэнхимийн нэг ургамлыг асарч, QR-ээр check-in хийнэ.', den: 'Each student cares for one plant in the department and checks in by QR.' },
     { icon: HeartHandshake, mn: 'Дэмжлэг', en: 'Support', dmn: 'Нууцлалтай сэтгэл зүйн зөвлөгөө, санал хүсэлтийн ил тод хариу.', den: 'Confidential counselling and transparent answers to feedback.' },
   ]
@@ -29,8 +29,8 @@ export default function About() {
         </h1>
         <p className="mt-5 max-w-2xl text-[16px] leading-7 text-ink-2">
           {t(
-            'ISMD Student Hub бол тэнхимийн оюутнууд, багш нар, төгсөгчид, хамтрагч байгууллагуудыг нэг дижитал орчинд холбох платформ. Мэдээлэл, мэдлэг, боломж, хамтын ажиллагааг нэг дор нэгтгэнэ.',
-            'ISMD Student Hub connects the department’s students, faculty, alumni and partner organisations in one digital space — information, knowledge, opportunities and collaboration together.',
+            'ISMD Student Hub бол тэнхимийн оюутан, багш, төгсөгч, хамтрагч байгууллагуудад зориулсан вэб сайт. Энд зарлал, боломж, төсөл, community хэлэлцүүлэг байна.',
+            'ISMD Student Hub is a website for the department’s students, faculty, alumni and partner organisations. It holds notices, opportunities, projects and a community forum.',
           )}
         </p>
         <div className="mt-6 flex flex-wrap gap-2">

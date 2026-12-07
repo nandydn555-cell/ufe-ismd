@@ -14,10 +14,10 @@ export function SiteFooter() {
       wordmark="ISMD"
       brand="ISMD Student Hub"
       blurb={t(
-        'СЭЗИС-ийн Мэдээллийн системийн удирдлагын тэнхимийн оюутнуудын дижитал орчин.',
-        'The digital home of UFE Information Systems Department students.',
+        'СЭЗИС-ийн Мэдээллийн системийн удирдлагын тэнхимийн оюутнуудад зориулсан сайт.',
+        'The student site of the UFE Information Systems Department.',
       )}
-      tagline={t('Нэг тэнхим. Нэг нийгэмлэг. Хязгааргүй боломж.', 'One department. One community. Endless possibilities.')}
+      tagline={t('Хугацаа, боломж, төсөл, community.', 'Deadlines, opportunities, projects and community.')}
       columns={[
         {
           title: t('Тэнхим', 'Department'),

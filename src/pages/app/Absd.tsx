@@ -53,7 +53,7 @@ export default function Absd() {
     <div>
       <PageHeader
         title={t('АБСД ба дадлага', 'Work-based learning & internships')}
-        description={t('Ажлын байранд суурилсан дадлага (АБСД) болон дадлагын байрууд. Байгууллагын өмнөх дадлагажигчдын туршлагыг харж, өргөдлөө нэг дороос хянаарай.', 'Work-based learning (АБСД) and internship places. See what earlier interns said, apply, and follow every step in one place.')}
+        description={t('Ажлын байранд суурилсан дадлага (АБСД) болон дадлагын байрууд. Байгууллагын өмнөх дадлагажигчдын туршлагыг харж, өргөдлөө хянаарай.', 'Work-based learning (АБСД) and internship places. See what earlier interns said, apply, and follow your application.')}
       />
       {tabs.length > 1 ? <Tabs tabs={tabs} value={tab} onChange={setTab} className="mb-5" /> : null}
 
