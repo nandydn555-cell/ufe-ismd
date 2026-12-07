@@ -179,7 +179,7 @@ function Sidebar({ onClose }: { onClose?: () => void }) {
           if (!items.length) return null
           return (
             <div key={g.en} className="mb-4">
-              <p className="mb-1 px-3 text-[11.5px] font-semibold text-muted">{lang === 'en' ? g.en : g.mn}</p>
+              <p className="mb-1 px-3 text-xs font-semibold text-muted">{lang === 'en' ? g.en : g.mn}</p>
               <ul className="grid gap-0.5">
                 {items.map((it) => (
                   <li key={it.to}>
@@ -212,7 +212,7 @@ function Sidebar({ onClose }: { onClose?: () => void }) {
 function TopBar({ onMenu }: { onMenu: () => void }) {
   const { t } = useLang()
   return (
-    <header className="no-print sticky top-0 z-20 flex h-16 items-center justify-between gap-3 border-b border-line/80 bg-white/85 px-4 backdrop-blur-md md:px-8">
+    <header className="no-print sticky top-0 z-20 flex h-[calc(4rem+env(safe-area-inset-top))] items-center justify-between gap-3 border-b border-line/80 bg-white/85 px-4 pt-[env(safe-area-inset-top)] backdrop-blur-md md:px-8">
       <div className="flex items-center gap-2">
         <button type="button" onClick={onMenu} className="grid size-9 place-items-center rounded-item text-ink-2 hover:bg-canvas lg:hidden" aria-label={t('Цэс нээх', 'Open menu')}>
           <Menu className="size-5" />
@@ -303,7 +303,7 @@ function NotificationBell() {
         aria-expanded={open}
       >
         <Bell className="size-[19px]" />
-        {unread ? <span className="absolute right-1 top-1 grid min-w-4 place-items-center rounded-full bg-must px-1 text-[10px] font-bold leading-4 text-white">{unread > 9 ? '9+' : unread}</span> : null}
+        {unread ? <span className="absolute right-1 top-1 grid min-w-4 place-items-center rounded-full bg-must px-1 text-xs font-bold leading-4 text-white">{unread > 9 ? '9+' : unread}</span> : null}
       </button>
       {open ? (
         <div className="absolute right-0 top-11 z-50 w-[min(92vw,380px)] overflow-hidden rounded-panel border border-line bg-white shadow-lift animate-pop">
@@ -333,7 +333,7 @@ function NotificationBell() {
                   <span className="min-w-0">
                     <span className="block text-[13.5px] font-semibold leading-5 text-ink">{n.title}</span>
                     {n.body ? <span className="mt-0.5 line-clamp-2 block text-[12.5px] leading-5 text-muted">{n.body}</span> : null}
-                    <span className="mt-1 block text-[11.5px] text-muted">{relative(n.created_at, lang)}</span>
+                    <span className="mt-1 block text-xs text-muted">{relative(n.created_at, lang)}</span>
                   </span>
                 </button>
               </li>
@@ -402,12 +402,12 @@ function BottomNav({ onMenu }: { onMenu: () => void }) {
   return (
     <nav className="no-print fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden" aria-label={t('Доод цэс', 'Bottom navigation')}>
       {items.map((it) => (
-        <NavLink key={it.to} to={it.to} end={it.end} className={({ isActive }) => cn('flex h-14 flex-col items-center justify-center gap-0.5 text-[10.5px] font-semibold', isActive ? 'text-brand' : 'text-muted')}>
+        <NavLink key={it.to} to={it.to} end={it.end} className={({ isActive }) => cn('flex h-14 flex-col items-center justify-center gap-0.5 text-xs font-semibold', isActive ? 'text-brand' : 'text-muted')}>
           <it.icon className="size-5" />
           {it.label}
         </NavLink>
       ))}
-      <button type="button" onClick={onMenu} className="flex h-14 flex-col items-center justify-center gap-0.5 text-[10.5px] font-semibold text-muted">
+      <button type="button" onClick={onMenu} className="flex h-14 flex-col items-center justify-center gap-0.5 text-xs font-semibold text-muted">
         <Menu className="size-5" />
         {t('Бусад', 'More')}
       </button>

@@ -90,7 +90,7 @@ function Thumb({ config, crop, text }: { config: CharacterConfig; crop: 'bust' |
       <span className={cn('block overflow-hidden rounded-[10px] bg-sky/70', crop === 'bust' ? 'aspect-square' : 'aspect-[220/300]')}>
         <img src={characterDataUrl(config, { crop })} alt="" className={cn('h-full w-full', crop === 'full' && 'object-cover object-top')} draggable={false} />
       </span>
-      <span className="mt-1.5 block truncate text-center text-[11.5px] font-medium leading-4 text-ink-2">{text}</span>
+      <span className="mt-1.5 block truncate text-center text-xs font-medium leading-4 text-ink-2">{text}</span>
     </>
   )
 }

@@ -93,7 +93,7 @@ export default function Absd() {
                       <p className="mt-3 text-[14px] leading-6 text-ink-2">{p.description}</p>
                       <div className="mt-3 flex flex-wrap gap-1.5">
                         {p.skills.map((s) => (
-                          <span key={s} className="rounded-chip bg-canvas px-2 py-0.5 text-[11.5px] font-medium text-ink-2 ring-1 ring-line">{s}</span>
+                          <span key={s} className="rounded-chip bg-canvas px-2 py-0.5 text-xs font-medium text-ink-2 ring-1 ring-line">{s}</span>
                         ))}
                       </div>
                       {o?.experience_notes ? (

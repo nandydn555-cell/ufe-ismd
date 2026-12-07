@@ -48,7 +48,7 @@ export function SiteFooter() {
         { kind: 'yeti', letter: 0, seat: 'front', offset: -0.34, name: 'Батаа', says: t('Семинарт уулзъя!', 'See you at the seminar!') },
         { kind: 'bird', letter: 1, seat: 'top', offset: 0.02, name: 'Жиргээ', says: t('Шинэ зар гарлаа!', 'New notice is out!') },
         { kind: 'kid', letter: 2, seat: 'top', offset: -0.05, name: 'Номин', says: t('Хакатонд баг хайж байна уу?', 'Need a hackathon team?') },
-        { kind: 'mushroom', letter: 3, seat: 'front', offset: 0.36, scale: 0.9, name: t('Ногоон найз', 'Green Friend'), says: t('Намайг услахаа мартаагүй биз? 🌱', "Don't forget to water me 🌱") },
+        { kind: 'mushroom', letter: 3, seat: 'front', offset: 0.36, scale: 0.9, name: t('Ногоон найз', 'Green Friend'), says: t('Намайг услахаа мартаагүй биз?', "Don't forget to water me") },
       ]}
       doodles={['star', 'sparkle', 'heart', 'bolt', 'plane', 'spiral']}
       copyright={t('© 2026 СЭЗИС · Мэдээллийн системийн удирдлагын тэнхим', '© 2026 UFE · Information Systems Department')}

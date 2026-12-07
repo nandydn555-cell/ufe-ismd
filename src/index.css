@@ -17,14 +17,14 @@
   --color-canvas: #f7f9fc;
   --color-ink: #0f172a;
   --color-ink-2: #334155;
-  --color-muted: #64748b;
+  --color-muted: #586880;
   --color-line: #e2e8f0;
   --color-line-2: #cbd5e1;
   --color-must: #c81e3a;
   --color-must-bg: #fdecef;
   --color-warn: #a15c00;
   --color-warn-bg: #fff4e0;
-  --color-leaf: #2e7d5b;
+  --color-leaf: #276b4d;
   --color-leaf-bg: #e6f4ec;
 
   --radius-panel: 20px;
@@ -58,7 +58,7 @@
   --secondary: #eaf3ff;
   --secondary-foreground: #1246a0;
   --muted: #f1f5f9;
-  --muted-foreground: #64748b;
+  --muted-foreground: #586880;
   --accent: #eaf3ff;
   --accent-foreground: #0f172a;
   --destructive: #c81e3a;

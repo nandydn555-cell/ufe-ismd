@@ -65,7 +65,7 @@ function Stages({ r, canComplete }: { r: ThesisRequest; canComplete: boolean }) 
       {r.stages.map((s, i) => (
         <li key={s.key} className={cn('rounded-item border p-3', s.done_at ? 'border-[#c4e5d2] bg-leaf-bg/50' : next?.key === s.key ? 'border-brand' : 'border-line')}>
           <div className="flex flex-wrap items-center gap-3">
-            <span className={cn('grid size-6 place-items-center rounded-full text-[11px] font-bold', s.done_at ? 'bg-leaf text-white' : 'bg-canvas text-ink-2 ring-1 ring-line')}>{s.done_at ? <Check className="size-3.5" aria-hidden /> : i + 1}</span>
+            <span className={cn('grid size-6 place-items-center rounded-full text-xs font-bold', s.done_at ? 'bg-leaf text-white' : 'bg-canvas text-ink-2 ring-1 ring-line')}>{s.done_at ? <Check className="size-3.5" aria-hidden /> : i + 1}</span>
             <span className="flex-1 text-[14px] font-medium text-ink">{stageL(s.key, lang)}</span>
             {s.done_at ? <span className="text-[12px] text-muted">{fmtDate(s.done_at, lang)}</span> : null}
             {canComplete && next?.key === s.key && s.key !== 'defense' && r.status === 'approved' ? (

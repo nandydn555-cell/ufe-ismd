@@ -51,7 +51,7 @@ export default function Faculty() {
                   <h2 className="mt-3 text-[16px] font-semibold text-ink">{f.name}</h2>
                   <p className="text-[13px] text-muted">{f.title}</p>
                   <div className="mt-3 flex flex-wrap gap-1">
-                    {f.specialization.map((s) => <span key={s} className="rounded-chip bg-canvas px-2 py-0.5 text-[11.5px] font-medium text-ink-2 ring-1 ring-line">{s}</span>)}
+                    {f.specialization.map((s) => <span key={s} className="rounded-chip bg-canvas px-2 py-0.5 text-xs font-medium text-ink-2 ring-1 ring-line">{s}</span>)}
                   </div>
                   <p className="mt-auto pt-3 text-[12.5px] text-muted">{f.courses.slice(0, 3).join(' · ')}</p>
                   <div className="mt-3 flex flex-wrap gap-1">

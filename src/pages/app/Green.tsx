@@ -77,7 +77,7 @@ function MyPlant() {
             <p className="text-[15px] font-semibold text-ink">{t('Танд одоогоор ургамал алга', 'You do not have a plant yet')}</p>
             <p className="text-[13.5px] text-muted">{t('Доорх жагсаалтаас сонгох эсвэл санамсаргүйгээр оноолгоорой.', 'Pick one below, or let us assign one at random.')}</p>
           </div>
-          <Button variant="leaf" disabled={!available.length} onClick={() => void run(async () => { const p = await assignRandomPlant(actor); return p }, t('Ургамал оноогдлоо 🌱', 'Plant assigned 🌱'))}>
+          <Button variant="leaf" disabled={!available.length} onClick={() => void run(async () => { const p = await assignRandomPlant(actor); return p }, t('Ургамал оноогдлоо', 'Plant assigned'))}>
             <Gift aria-hidden /> {t('Санамсаргүй оноох', 'Assign me one')}
           </Button>
         </Card>
@@ -92,7 +92,7 @@ function MyPlant() {
                   <p className="mt-2 text-[14.5px] font-semibold text-ink">{p.name}</p>
                   <p className="text-[12.5px] text-muted">{p.species}</p>
                   <p className="mt-1 inline-flex items-center gap-1 text-[12px] text-muted"><MapPin className="size-3" aria-hidden /> {p.location}</p>
-                  <Button size="sm" variant="secondary" className="mt-3" onClick={() => void run(() => adoptPlant(actor, p.id), t(`${p.name} одоо таных 🌱`, `${p.name} is yours 🌱`))}>
+                  <Button size="sm" variant="secondary" className="mt-3" onClick={() => void run(() => adoptPlant(actor, p.id), t(`${p.name} одоо таных`, `${p.name} is yours`))}>
                     {t('Асрах', 'Adopt')}
                   </Button>
                 </Card>
@@ -147,7 +147,7 @@ function MyPlant() {
               <Droplets aria-hidden /> {t('Усаллаа', 'I watered it')}
             </Button>
           </div>
-          {last ? <p className="rounded-item bg-leaf-bg px-3 py-2 text-[13.5px] font-semibold text-leaf md:col-span-2">+{last.points} {t('оноо', 'points')} · {t(`${last.streak} дараалсан check-in`, `streak ${last.streak}`)} 🌱</p> : null}
+          {last ? <p className="rounded-item bg-leaf-bg px-3 py-2 text-[13.5px] font-semibold text-leaf md:col-span-2">+{last.points} {t('оноо', 'points')} · {t(`${last.streak} дараалсан check-in`, `streak ${last.streak}`)}</p> : null}
         </div>
         <div className="flex flex-wrap gap-2 border-t border-line px-6 py-4">
           <Button size="sm" variant="ghost" onClick={() => setTransfer(true)}><Repeat aria-hidden /> {t('Өөр оюутанд шилжүүлэх', 'Hand over to a student')}</Button>
@@ -189,7 +189,7 @@ function MyPlant() {
           footer={
             <>
               <Button variant="secondary" onClick={() => void run(() => graduatePlant(actor, plant, 'release'), t('Ургамал дараагийн оюутанд үлдлээ', 'Left for the next student')).then(() => setGrad(false))}>{t('Үлдээх', 'Leave it')}</Button>
-              <Button variant="leaf" onClick={() => void run(() => graduatePlant(actor, plant, 'take_home'), t('Баяр хүргэе! Ургамлаа аваад яваарай 🌱', 'Congratulations! Take it home 🌱')).then(() => setGrad(false))}>{t('Гэртээ авч явах', 'Take it home')}</Button>
+              <Button variant="leaf" onClick={() => void run(() => graduatePlant(actor, plant, 'take_home'), t('Баяр хүргэе! Ургамлаа аваад яваарай', 'Congratulations! Take it home')).then(() => setGrad(false))}>{t('Гэртээ авч явах', 'Take it home')}</Button>
             </>
           }
         />

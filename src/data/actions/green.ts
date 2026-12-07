@@ -39,7 +39,7 @@ export async function adoptPlant(actor: Actor, plantId: string, how: 'chosen' | 
   if (plants.some((x) => x.owner_id === target && x.status === 'owned')) throw new Error('Нэг оюутан нэг ургамлын эзэн байна.')
   await store.update('plants', plantId, { status: 'owned', owner_id: target })
   await store.insert('plant_ownership', { plant_id: plantId, user_id: target, from_at: nowIso(), to_at: null, how })
-  if (forUser) await notify([forUser], { title: 'Танд Ногоон найз оноогдлоо 🌱', body: `${p.name} (${p.species}) — ${p.location}`, link: '/app/green', kind: 'plant', dedupe_key: null })
+  if (forUser) await notify([forUser], { title: 'Танд Ногоон найз оноогдлоо', body: `${p.name} (${p.species}) — ${p.location}`, link: '/app/green', kind: 'plant', dedupe_key: null })
   await audit(actor, 'plant.adopt', 'plants', plantId, { how, user: target })
 }
 
@@ -92,7 +92,7 @@ export async function transferPlant(actor: Actor, plant: Plant, toUserId: string
   if (own) await store.update('plant_ownership', own.id, { to_at: nowIso() })
   await store.insert('plant_ownership', { plant_id: plant.id, user_id: toUserId, from_at: nowIso(), to_at: null, how: reason })
   await store.update('plants', plant.id, { owner_id: toUserId, status: 'owned' })
-  await notify([toUserId], { title: reason === 'inherited' ? 'Танд Ногоон найз өвлөгдлөө 🌱' : 'Танд ургамал шилжлээ', body: `${plant.name} — ${plant.location}`, link: '/app/green', kind: 'plant', dedupe_key: null })
+  await notify([toUserId], { title: reason === 'inherited' ? 'Танд Ногоон найз өвлөгдлөө' : 'Танд ургамал шилжлээ', body: `${plant.name} — ${plant.location}`, link: '/app/green', kind: 'plant', dedupe_key: null })
   await audit(actor, 'plant.' + reason, 'plants', plant.id, { to: toUserId })
 }
 

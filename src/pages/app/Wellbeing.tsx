@@ -121,7 +121,7 @@ function Support() {
               </li>
             ))}
           </ul>
-          <p className="mt-2 text-[11.5px] text-muted">{t('Кодууд зөвхөн энэ төхөөрөмжид хадгалагдана.', 'Codes are kept on this device only.')}</p>
+          <p className="mt-2 text-xs text-muted">{t('Кодууд зөвхөн энэ төхөөрөмжид хадгалагдана.', 'Codes are kept on this device only.')}</p>
         </div>
       </Card>
 
@@ -163,7 +163,7 @@ function Support() {
               {myMoods.map((m) => (
                 <div key={m.id} className="flex flex-1 flex-col items-center gap-1">
                   <div className={cn('w-full rounded-t-[6px]', m.mood >= 4 ? 'bg-leaf' : m.mood === 3 ? 'bg-brand' : 'bg-warn')} style={{ height: `${m.mood * 18}px` }} />
-                  <span className="text-[10px] text-muted">{m.week.slice(-3)}</span>
+                  <span className="text-xs text-muted">{m.week.slice(-3)}</span>
                 </div>
               ))}
             </div>

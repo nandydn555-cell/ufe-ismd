@@ -342,10 +342,10 @@ function StepGreen({ onDone, onBack }: { onDone: () => void; onBack: () => void 
           </Button>
         ) : (
           <>
-            <Button variant="leaf" size="lg" disabled={!pick} onClick={() => void run(async () => { await adoptPlant(actor, pick!); onDone() }, t('Ногоон найзтай боллоо 🌱', 'You adopted a plant 🌱'))}>
+            <Button variant="leaf" size="lg" disabled={!pick} onClick={() => void run(async () => { await adoptPlant(actor, pick!); onDone() }, t('Ногоон найзтай боллоо', 'You adopted a plant'))}>
               <Sprout aria-hidden /> {t('Энэ ургамлыг үрчлэх', 'Adopt this plant')}
             </Button>
-            <Button variant="secondary" size="lg" disabled={!available.length} onClick={() => void run(async () => { await assignRandomPlant(actor); onDone() }, t('Танд ургамал оноогдлоо 🌱', 'A plant was assigned to you 🌱'))}>
+            <Button variant="secondary" size="lg" disabled={!available.length} onClick={() => void run(async () => { await assignRandomPlant(actor); onDone() }, t('Танд ургамал оноогдлоо', 'A plant was assigned to you'))}>
               <Dices aria-hidden /> {t('Санамсаргүй оноох', 'Assign me one')}
             </Button>
             <Button variant="ghost" size="lg" onClick={onDone}>

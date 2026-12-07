@@ -110,7 +110,7 @@ export default function Portfolio() {
                   <p className="mt-2 text-[12px] text-muted">{[i.course, i.semester, fmtDate(i.created_at, lang)].filter(Boolean).join(' · ')}</p>
                   {i.skills.length ? (
                     <div className="mt-2 flex flex-wrap gap-1">
-                      {i.skills.map((s) => <span key={s} className="rounded-chip bg-canvas px-2 py-0.5 text-[11.5px] font-medium text-ink-2 ring-1 ring-line">{s}</span>)}
+                      {i.skills.map((s) => <span key={s} className="rounded-chip bg-canvas px-2 py-0.5 text-xs font-medium text-ink-2 ring-1 ring-line">{s}</span>)}
                     </div>
                   ) : null}
                   {i.files.length ? <FileList files={i.files} className="mt-3" /> : null}

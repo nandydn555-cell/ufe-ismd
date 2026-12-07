@@ -63,7 +63,7 @@ export default function PlantQR() {
         ) : mine && p.status === 'owned' ? (
           done ? (
             <div className="rounded-panel border border-[#c4e5d2] bg-leaf-bg p-4 text-leaf">
-              <p className="text-[16px] font-semibold">+{done.points} {t('оноо', 'points')} 🌱</p>
+              <p className="text-[16px] font-semibold">+{done.points} {t('оноо', 'points')}</p>
               <p className="text-[13px]">{t(`Дараалсан ${done.streak} дахь check-in`, `Check-in streak: ${done.streak}`)}</p>
             </div>
           ) : (

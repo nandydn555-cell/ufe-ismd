@@ -161,13 +161,13 @@ function MonthView({ items }: { items: RadarItem[] }) {
                   <ul className="mt-1 grid gap-1">
                     {list.slice(0, 3).map((it) => (
                       <li key={it.id}>
-                        <Link to={it.link} title={it.title} className="flex items-center gap-1 truncate rounded-[5px] bg-sky/60 px-1 py-0.5 text-[11px] font-medium text-ink hover:bg-sky-2">
+                        <Link to={it.link} title={it.title} className="flex items-center gap-1 truncate rounded-[5px] bg-sky/60 px-1 py-0.5 text-xs font-medium text-ink hover:bg-sky-2">
                           <span className={cn('size-1.5 shrink-0 rounded-full', KIND_TONE[it.kind])} aria-hidden />
                           <span className="truncate">{it.title}</span>
                         </Link>
                       </li>
                     ))}
-                    {list.length > 3 ? <li className="px-1 text-[11px] text-muted">+{list.length - 3}</li> : null}
+                    {list.length > 3 ? <li className="px-1 text-xs text-muted">+{list.length - 3}</li> : null}
                   </ul>
                 </>
               ) : null}

@@ -110,7 +110,7 @@ export async function respondToJoin(actor: Actor, requestId: string, accept: boo
   const post = (await store.all('posts')).find((p) => p.id === r.post_id)
   if (!post || post.author_id !== actor.id) throw new PermissionError()
   await store.update('team_requests', requestId, { status: accept ? 'accepted' : 'declined' })
-  await notify([r.user_id], { title: accept ? 'Таныг багт хүлээн авлаа 🎉' : 'Багийн хүсэлт татгалзагдлаа', body: post.title, link: `/app/community/${post.id}`, kind: 'community', dedupe_key: null })
+  await notify([r.user_id], { title: accept ? 'Таныг багт хүлээн авлаа' : 'Багийн хүсэлт татгалзагдлаа', body: post.title, link: `/app/community/${post.id}`, kind: 'community', dedupe_key: null })
   if (accept) {
     const accepted = (await store.all('team_requests')).filter((t) => t.post_id === post.id && t.status === 'accepted').length
     if (post.team_size && accepted + 1 >= post.team_size) await store.update('posts', post.id, { team_open: false })
