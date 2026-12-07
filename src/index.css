@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Source Serif 4", ui-serif, Georgia, serif;
+
+  --color-brand: #0052cc;
+  --color-brand-600: #0047b3;
+  --color-royal: #1246a0;
+  --color-navy: #082452;
+  --color-navy-900: #061a3b;
+  --color-accent: #3b82f6;
+  --color-sky: #eaf3ff;
+  --color-sky-2: #d6e7ff;
+  --color-canvas: #f7f9fc;
+  --color-ink: #0f172a;
+  --color-ink-2: #334155;
+  --color-muted: #64748b;
+  --color-line: #e2e8f0;
+  --color-line-2: #cbd5e1;
+  --color-must: #c81e3a;
+  --color-must-bg: #fdecef;
+  --color-warn: #a15c00;
+  --color-warn-bg: #fff4e0;
+  --color-leaf: #2e7d5b;
+  --color-leaf-bg: #e6f4ec;
+
+  --radius-panel: 20px;
+  --radius-item: 12px;
+  --radius-chip: 8px;
+
+  --shadow-soft: 0 1px 2px rgba(8, 36, 82, 0.06), 0 8px 24px -12px rgba(8, 36, 82, 0.18);
+  --shadow-lift: 0 2px 4px rgba(8, 36, 82, 0.06), 0 18px 40px -18px rgba(8, 36, 82, 0.35);
+
+  --animate-rise: rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-pop: pop 0.35s cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes pop {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: none; }
+}
+
+/* shadcn-compatible tokens so CLI-added primitives inherit the ISMD palette */
+:root {
+  --background: #f7f9fc;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --primary: #0052cc;
+  --primary-foreground: #ffffff;
+  --secondary: #eaf3ff;
+  --secondary-foreground: #1246a0;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #eaf3ff;
+  --accent-foreground: #0f172a;
+  --destructive: #c81e3a;
+  --border: #e2e8f0;
+  --input: #cbd5e1;
+  --ring: #3b82f6;
+  --radius: 12px;
+  color-scheme: light;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "cv11", "ss01";
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: #cfe0ff;
+}
+
+.font-display {
+  font-optical-sizing: auto;
+}
+
+/* thin, quiet scrollbars for horizontal rails */
+.rail {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.prose-ismd p { margin: 0 0 0.75em; line-height: 1.65; }
+.prose-ismd p:last-child { margin-bottom: 0; }
+
+pre.code {
+  background: #0b1a33;
+  color: #dbe7ff;
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  padding: 14px 16px;
+  border-radius: 12px;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* A grid with no column template gets one implicit `auto` column, which grows to fit
+   unbreakable/truncated text and pushes cards past the viewport on phones. Give every
+   grid a shrinkable single column by default; grid-cols-* utilities (utilities layer) still win. */
+@layer base {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
