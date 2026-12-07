@@ -57,7 +57,7 @@ export default function Clubs() {
                   <p className="mt-1 text-[13.5px] leading-6 text-muted">{c.tagline}</p>
                   <div className="mt-3 flex flex-wrap gap-1.5">
                     {c.focus.map((f) => (
-                      <span key={f} className="rounded-chip bg-canvas px-2 py-0.5 text-[11.5px] font-medium text-ink-2 ring-1 ring-line">{f}</span>
+                      <span key={f} className="rounded-chip bg-canvas px-2 py-0.5 text-xs font-medium text-ink-2 ring-1 ring-line">{f}</span>
                     ))}
                   </div>
                   <div className="mt-auto flex items-center justify-between gap-3 pt-5 text-[12.5px] text-muted">

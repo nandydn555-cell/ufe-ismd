@@ -89,7 +89,7 @@ export default function Projects() {
                   <p className="mt-3 line-clamp-3 text-[14px] leading-6 text-ink-2">{p.brief}</p>
                   <div className="mt-3 flex flex-wrap gap-1.5">
                     {p.skills.map((s) => (
-                      <span key={s} className="rounded-chip bg-canvas px-2 py-0.5 text-[11.5px] font-medium text-ink-2 ring-1 ring-line">{s}</span>
+                      <span key={s} className="rounded-chip bg-canvas px-2 py-0.5 text-xs font-medium text-ink-2 ring-1 ring-line">{s}</span>
                     ))}
                   </div>
                   <p className="mt-auto flex flex-wrap gap-4 pt-4 text-[12.5px] text-muted">

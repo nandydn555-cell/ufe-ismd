@@ -41,14 +41,14 @@ export function StatusTimeline({ app }: { app: Application }) {
             <span className="flex flex-col items-center gap-1">
               <span
                 className={cn(
-                  'grid size-6 place-items-center rounded-full text-[11px] font-bold ring-2',
+                  'grid size-6 place-items-center rounded-full text-xs font-bold ring-2',
                   current && (s === 'rejected' || s === 'withdrawn') ? 'bg-must text-white ring-must' : h ? 'bg-brand text-white ring-brand' : 'bg-white text-muted ring-line-2',
                 )}
                 aria-current={current ? 'step' : undefined}
               >
                 {h && !current ? <Check className="size-3.5" aria-hidden /> : i + 1}
               </span>
-              <span className={cn('max-w-[76px] text-center text-[10.5px] leading-tight', current ? 'font-semibold text-ink' : 'text-muted')}>
+              <span className={cn('max-w-[76px] text-center text-xs leading-tight', current ? 'font-semibold text-ink' : 'text-muted')}>
                 {pickL(APP_STATUS_L, s, lang)}
                 {h ? <span className="block font-normal text-muted">{fmtDateTime(h.at, lang).split(' ')[0]}</span> : null}
               </span>

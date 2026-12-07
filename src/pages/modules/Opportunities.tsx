@@ -221,7 +221,7 @@ function OppRow({ o, m, closed, open, onToggle, signedIn }: { o: Opportunity; m:
                     </li>
                   ))}
                 </ul>
-                <p className="mt-2 text-[11.5px] text-muted">{t('Дүрэм дээр суурилсан тооцоо. Профайлаа шинэчилбэл өөрчлөгдөнө.', 'Rule-based. Updates when you edit your profile.')}</p>
+                <p className="mt-2 text-xs text-muted">{t('Дүрэм дээр суурилсан тооцоо. Профайлаа шинэчилбэл өөрчлөгдөнө.', 'Rule-based. Updates when you edit your profile.')}</p>
               </div>
             ) : null}
             {saved ? <SavedPanel id={saved.id} /> : null}

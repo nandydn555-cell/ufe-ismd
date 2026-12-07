@@ -133,7 +133,7 @@ export async function setApplicationStatus(actor: Actor, appId: string, status: 
   if (app.kind === 'position' && status === 'completed') await issueCertificate(actor, app.applicant_id, 'absd', app.ref_id)
 
   const members = [app.applicant_id, ...app.teammates]
-  const label: Record<string, string> = { under_review: 'хянагдаж байна', interview: 'ярилцлагад урилаа', accepted: 'тэнцлээ 🎉', rejected: 'тэнцээгүй', in_progress: 'хэрэгжиж эхэллээ', completed: 'амжилттай дууслаа' }
+  const label: Record<string, string> = { under_review: 'хянагдаж байна', interview: 'ярилцлагад урилаа', accepted: 'тэнцлээ', rejected: 'тэнцээгүй', in_progress: 'хэрэгжиж эхэллээ', completed: 'амжилттай дууслаа' }
   await notify(members, { title: `Таны өргөдөл ${label[status] || status}`, body: note || '', link: app.kind === 'project' ? `/app/projects/${app.ref_id}` : '/app/applications', kind: 'application', dedupe_key: null })
   await audit(actor, 'application.status', 'applications', appId, { status })
 }

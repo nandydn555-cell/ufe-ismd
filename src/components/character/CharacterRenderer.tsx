@@ -49,7 +49,7 @@ export function NicknameLabel({ nickname, highlight, className }: { nickname: st
   return (
     <span
       className={cn(
-        'inline-flex max-w-[14ch] items-center truncate rounded-full border px-2 py-0.5 text-[11px] font-semibold leading-4',
+        'inline-flex max-w-[14ch] items-center truncate rounded-full border px-2 py-0.5 text-xs font-semibold leading-4',
         highlight ? 'border-brand bg-brand text-white' : 'border-line bg-white/95 text-ink',
         className,
       )}

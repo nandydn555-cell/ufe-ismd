@@ -85,7 +85,7 @@ function MentorList() {
                   <p className="text-[13px] text-muted">{m.headline}{m.company ? ` · ${m.company}` : ''}</p>
                   <p className="mt-2 line-clamp-3 text-[13.5px] leading-6 text-ink-2">{m.bio}</p>
                   <div className="mt-3 flex flex-wrap gap-1">
-                    {m.expertise.map((e) => <span key={e} className="rounded-chip bg-canvas px-2 py-0.5 text-[11.5px] font-medium text-ink-2 ring-1 ring-line">{e}</span>)}
+                    {m.expertise.map((e) => <span key={e} className="rounded-chip bg-canvas px-2 py-0.5 text-xs font-medium text-ink-2 ring-1 ring-line">{e}</span>)}
                   </div>
                   <div className="mt-auto flex items-center justify-between gap-3 pt-4">
                     <span className="text-[12.5px] text-muted">{free.length ? t(`${free.length} сул цаг`, `${free.length} free slots`) : t('Сул цаггүй', 'No free slots')}</span>

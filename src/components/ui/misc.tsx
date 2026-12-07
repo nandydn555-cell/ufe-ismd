@@ -18,7 +18,7 @@ const tones = {
 export type Tone = keyof typeof tones
 
 export function Badge({ tone = 'neutral', children, className }: { tone?: Tone; children: ReactNode; className?: string }) {
-  return <span className={cn('inline-flex h-[22px] items-center gap-1 whitespace-nowrap rounded-chip px-2 text-[11.5px] font-semibold ring-1 ring-inset [&_svg]:size-3', tones[tone], className)}>{children}</span>
+  return <span className={cn('inline-flex h-[22px] items-center gap-1 whitespace-nowrap rounded-chip px-2 text-xs font-semibold ring-1 ring-inset [&_svg]:size-3', tones[tone], className)}>{children}</span>
 }
 
 export function DemoBadge({ className }: { className?: string }) {
@@ -127,7 +127,7 @@ export function Tabs<T extends string>({ tabs, value, onChange, className }: { t
           )}
         >
           {tb.label}
-          {tb.count ? <span className="rounded-full bg-sky px-1.5 text-[11px] font-bold text-royal">{tb.count}</span> : null}
+          {tb.count ? <span className="rounded-full bg-sky px-1.5 text-xs font-bold text-royal">{tb.count}</span> : null}
         </button>
       ))}
     </div>

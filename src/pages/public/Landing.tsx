@@ -1,6 +1,6 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router'
-import { ArrowRight, CalendarDays, MessagesSquare, Sprout } from 'lucide-react'
+import { ArrowRight, CalendarDays, MessagesSquare } from 'lucide-react'
 import { IsmdStudentCrowdHero, type HubSignal } from '@/components/ui/ismd-student-crowd-hero'
 import { SiteFooter } from '@/components/layout/Footer'
 import { ButtonLink } from '@/components/ui/button'
@@ -152,8 +152,7 @@ export default function Landing() {
 
       {/* Green Friend + clubs */}
       <section className="mx-auto grid max-w-[1240px] gap-6 px-5 py-16 md:grid-cols-2 md:py-20">
-        <div className="relative overflow-hidden rounded-panel bg-[#e6f4ec] p-8 md:p-10">
-          <Sprout className="absolute -right-6 -top-6 size-40 text-leaf/10" aria-hidden />
+        <div className="rounded-panel bg-leaf-bg p-8 md:p-10">
           <p className="text-[13px] font-semibold text-leaf">{t('Ногоон найз', 'Green Friend')}</p>
           <h2 className="mt-2 font-display text-[30px] leading-tight text-ink">{t('Тэнхимийн нэг ургамлыг арчил.', 'Look after a department plant.')}</h2>
           <p className="mt-3 max-w-md text-[15px] leading-6 text-ink-2">

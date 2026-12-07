@@ -37,7 +37,7 @@ export function Countdown({ iso, className }: { iso: string; className?: string 
     <span
       title={fmtDateTime(iso, lang)}
       className={cn(
-        'inline-flex h-[22px] items-center gap-1 whitespace-nowrap rounded-chip px-2 text-[11.5px] font-semibold tabular-nums ring-1 ring-inset',
+        'inline-flex h-[22px] items-center gap-1 whitespace-nowrap rounded-chip px-2 text-xs font-semibold tabular-nums ring-1 ring-inset',
         u === 'overdue' ? 'bg-canvas text-muted ring-line' : u === 'critical' ? 'bg-must-bg text-must ring-[#f7c6cf]' : u === 'soon' ? 'bg-warn-bg text-warn ring-[#f6dcb0]' : 'bg-sky text-royal ring-sky-2',
         className,
       )}

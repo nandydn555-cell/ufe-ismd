@@ -123,7 +123,7 @@ export default function PostDetail() {
         {p.body ? <RichText text={p.body} className="mt-5" /> : null}
         {p.code ? (
           <div className="mt-5">
-            <p className="mb-1 text-[11.5px] font-semibold text-muted">{p.code_lang}</p>
+            <p className="mb-1 text-xs font-semibold text-muted">{p.code_lang}</p>
             <pre className="code"><code>{p.code}</code></pre>
           </div>
         ) : null}
@@ -213,7 +213,7 @@ export default function PostDetail() {
           ) : signedIn ? (
             myReq ? (
               <p className="mt-3 text-[13.5px] text-ink-2">
-                {t('Таны хүсэлт', 'Your request')}: <b>{myReq.status === 'pending' ? t('хүлээгдэж байна', 'pending') : myReq.status === 'accepted' ? t('зөвшөөрөгдсөн 🎉', 'accepted 🎉') : t('татгалзсан', 'declined')}</b>
+                {t('Таны хүсэлт', 'Your request')}: <b>{myReq.status === 'pending' ? t('хүлээгдэж байна', 'pending') : myReq.status === 'accepted' ? t('зөвшөөрөгдсөн', 'accepted') : t('татгалзсан', 'declined')}</b>
               </p>
             ) : p.team_open ? (
               <form

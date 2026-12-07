@@ -137,7 +137,7 @@ export default function Community() {
                           </Badge>
                         ) : null}
                         {(p.category === 'team' ? p.team_skills : p.tags).slice(0, 4).map((x) => (
-                          <span key={x} className="rounded-chip bg-canvas px-2 py-0.5 text-[11.5px] font-medium text-ink-2 ring-1 ring-line">#{x}</span>
+                          <span key={x} className="rounded-chip bg-canvas px-2 py-0.5 text-xs font-medium text-ink-2 ring-1 ring-line">#{x}</span>
                         ))}
                         <span className="ml-auto inline-flex items-center gap-1 text-[12px] text-muted">
                           <MessageSquare className="size-3.5" aria-hidden /> {ccount.get(p.id) || 0}
